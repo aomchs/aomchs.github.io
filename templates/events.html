@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+{%- set data = load_data(path="data/events.toml") %}
+{%- set events = data.event %}
+{%- set today = now() | date(format="%Y%m%d") | int %}
+<h1>{{ page.title }}</h1>
+<div class="prose">{{ page.content | safe }}</div>
+
+<section aria-labelledby="upcoming">
+  <h2 id="upcoming">Upcoming events</h2>
+  {{ <upcoming events={events} /> }}
+</section>
+
+<section aria-labelledby="recent">
+  <h2 id="recent">Recent programs</h2>
+  {%- for e in events | sort(attribute="date") | reverse %}
+  {%- set last = e.end_date or e.date %}
+  {%- if last | date(format="%Y%m%d") | int < today %}
+  {{ <event e={e} /> }}
+  {%- endif %}
+  {%- endfor %}
+</section>
+{% endblock content %}

@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block content %}
+{%- set a = config.extra.archives %}
+{%- set r = config.extra.rentals %}
+{%- set cabin = config.extra.places.cabin %}
+{%- set mansell = config.extra.places.mansell %}
+<h1>{{ page.title }}</h1>
+<p class="lead">We have two locations in Alpharetta. Please check which one you need before you set out.</p>
+
+<section aria-labelledby="cabin">
+  <div class="split">
+    <div class="panel panel-tint">
+      <h2 id="cabin">{{ cabin.name }}: archives and gift shop</h2>
+      <p><strong>{{ a.hours }}</strong><br>{{ a.closed }}</p>
+      <p>{{ cabin.street }}<br>{{ cabin.city }}</p>
+      <p>Phone: <a class="phone" href="tel:+1{{ a.phone }}">{{ a.phone }}</a><br>Email: <a href="mailto:{{ a.email }}">{{ a.email }}</a></p>
+      <p><a class="btn-solid theme-primary" href="{{ cabin.map }}">Directions to the Log Cabin</a></p>
+    </div>
+    <div>
+      <h3>When you get there</h3>
+      <p>The cabin is in the Milton Avenue park, across from the school on the old Milton High School site. The archives are in the basement.</p>
+      <p>You are welcome to drop in during open hours. For longer research, please make an appointment first.</p>
+      <h3>Accessibility</h3>
+      <p>There is a concrete accessible parking pad at the front door, level with the main room, and an accessible restroom. The pad holds one car at a time.</p>
+      <p>The archives are downstairs. If stairs are difficult for you, please call ahead so we can help.</p>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="mansell">
+  <div class="split">
+    <div class="panel panel-tint">
+      <h2 id="mansell">{{ mansell.name }}</h2>
+      <p><strong>Tours and rentals by appointment</strong><br>Contact {{ r.name }}</p>
+      <p>{{ mansell.street }}<br>{{ mansell.city }}</p>
+      <p>Phone: <a class="phone" href="tel:+1{{ r.phone }}">{{ r.phone }}</a><br>Email: <a href="mailto:{{ r.email }}">{{ r.email }}</a></p>
+      <p><a class="btn-solid theme-primary" href="{{ mansell.map }}">Directions to the Mansell House</a></p>
+    </div>
+    <div>
+      <h3>Driving directions</h3>
+      <ol>
+        <li>Take Georgia 400 to Old Milton Parkway (Exit 10).</li>
+        <li>Go west on Old Milton Parkway for about 2 miles.</li>
+        <li>We are on the left (south side), on the grounds of Wills Park, next to a baseball field and east of the swimming pool.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="general">
+  <h2 id="general">General questions</h2>
+  <p>Email <a href="mailto:{{ config.extra.email }}">{{ config.extra.email }}</a>, or write to us at {{ mansell.street }}, {{ mansell.city }}.</p>
+  <p>You can also find us on Facebook and Instagram: search for “Alpharetta &amp; Old Milton County Historical Society.”</p>
+</section>
+
+<section aria-labelledby="museum">
+  <h2 id="museum">History museum at City Hall</h2>
+  <p>The Alpharetta &amp; Old Milton County History Museum is on the first floor of Alpharetta City Hall, 2 Park Plaza. The City also has an <a href="https://storymaps.arcgis.com/stories/f37f45610ba94828a4029e81f3e92462">online story map of Alpharetta’s history</a> and a <a href="https://www.alpharetta.ga.us/history">local history page</a>.</p>
+</section>
+{% endblock content %}

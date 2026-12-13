@@ -1,0 +1,57 @@
+base_url = "https://aomchs.org"
+title = "Alpharetta & Old Milton County Historical Society"
+description = "Preserving the past, in the present, for the future. Free monthly history programs, a research archive, and the historic Mansell House and Log Cabin in Alpharetta, Georgia."
+author = "Alpharetta & Old Milton County Historical Society, Inc."
+default_language = "en"
+
+compile_sass = true
+build_search_index = false
+generate_feeds = false
+
+[markdown]
+lazy_async_image = true
+smart_punctuation = true
+
+[extra]
+# A message shown in a yellow bar at the top of EVERY page, e.g. for closings.
+# Leave it empty ("") to hide the bar.
+notice = ""
+
+# Contact details. Change them here and they change everywhere on the site.
+email = "info@aomchs.org"
+join_form = "https://form.jotform.com/223174503583151"
+
+[extra.archives]
+phone = "770-231-7158"
+email = "aomchsarchives@gmail.com"
+hours = "Tuesdays and Thursdays, 10:30 am to 2:30 pm"
+closed = "Closed July 4th, Thanksgiving week, Christmas week and New Year’s Day."
+
+[extra.rentals]
+name = "Lacy Partyka"
+phone = "770-231-7160"
+email = "mansellhousealpharetta@gmail.com"
+
+[extra.places.cabin]
+name = "Log Cabin"
+street = "210 Milton Avenue"
+city = "Alpharetta, GA 30009"
+map = "https://www.google.com/maps/dir/?api=1&destination=210+Milton+Avenue%2C+Alpharetta%2C+GA+30009"
+
+[extra.places.mansell]
+name = "Mansell House & Gardens"
+street = "1835 Old Milton Parkway"
+city = "Alpharetta, GA 30009"
+map = "https://www.google.com/maps/dir/?api=1&destination=Mansell+House+and+Gardens%2C+1835+Old+Milton+Parkway%2C+Alpharetta%2C+GA+30009"
+
+[extra.nav]
+main = [
+  { name = "Events", link = "/events/" },
+  { name = "Newsletters", link = "/newsletters/" },
+  { name = "Visit & Contact", link = "/visit/" },
+  { name = "Rent Our Venues", link = "/rent/" },
+  { name = "Research", link = "/research/" },
+  { name = "Local History", link = "/history/" },
+  { name = "Gift Shop", link = "/gift-shop/" },
+  { name = "About", link = "/about/" },
+]

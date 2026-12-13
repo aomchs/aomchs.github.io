@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="hero">
+  <div>
+    <h1>Preserving the past, in the present, for the future</h1>
+    <p class="lead">We collect and share the history of Alpharetta and old Milton County, Georgia. Come to a free program, trace your family in our archives, or hold your celebration at the historic Mansell House.</p>
+    <div class="btn-row">
+      <a class="btn-solid theme-primary" href="/events/">See upcoming events</a>
+      <a class="btn-outline theme-primary" href="/join/">Become a member</a>
+    </div>
+  </div>
+  {{ <photo name="mansell-house" alt="The Mansell House, a white Queen Anne style home with a wide porch, surrounded by gardens" width={900} eager={true} /> }}
+</div>
+
+{%- set cabin = config.extra.places.cabin %}
+{%- set mansell = config.extra.places.mansell %}
+<section aria-labelledby="hours">
+  <h2 id="hours">Hours and locations</h2>
+  <div class="split">
+    <div class="panel panel-tint">
+      <h3>Archives and research library</h3>
+      <p><strong>{{ config.extra.archives.hours }}</strong><br>{{ config.extra.archives.closed }}</p>
+      <p>In the {{ cabin.name }} basement<br>{{ cabin.street }}, {{ cabin.city }}</p>
+      <p><a class="phone" href="tel:+1{{ config.extra.archives.phone }}">{{ config.extra.archives.phone }}</a></p>
+      <p><a href="{{ cabin.map }}">Get directions<span class="visually-hidden"> to the Log Cabin</span></a></p>
+    </div>
+    <div class="panel panel-tint">
+      <h3>{{ mansell.name }}</h3>
+      <p><strong>Tours and rentals by appointment</strong><br>Call {{ config.extra.rentals.name }} to see the house or reserve a date.</p>
+      <p>In Wills Park<br>{{ mansell.street }}, {{ mansell.city }}</p>
+      <p><a class="phone" href="tel:+1{{ config.extra.rentals.phone }}">{{ config.extra.rentals.phone }}</a></p>
+      <p><a href="{{ mansell.map }}">Get directions<span class="visually-hidden"> to the Mansell House</span></a></p>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="coming-up">
+  <h2 id="coming-up">Coming up</h2>
+  <p>Our history programs are usually held on the third Thursday evening of the month. They are free, and everyone is welcome.</p>
+  {%- set events = load_data(path="data/events.toml") %}
+  {{ <upcoming events={events.event} /> }}
+  <p><a href="/events/">All events and recent programs</a></p>
+</section>
+
+{%- set issues = load_data(path="data/newsletters.toml") %}
+{%- set latest = issues.newsletter | first %}
+<section aria-labelledby="looking-for">
+  <h2 id="looking-for">What are you looking for?</h2>
+  <div class="tasks">
+    <a class="task" href="/{{ latest.file | urlencode }}"><strong>{{ latest.name }} newsletter</strong> Read our latest issue of <em>History Matters</em> (PDF, {{ latest.size }})</a>
+    <a class="task" href="/rent/"><strong>Rent a venue</strong> Weddings, parties, reunions and meetings</a>
+    <a class="task" href="/research/"><strong>Research your family</strong> Family files, county records, photos and newspapers</a>
+    <a class="task" href="/history/"><strong>Explore local history</strong> Old buildings, early families and a timeline</a>
+    <a class="task" href="/gift-shop/"><strong>Shop for books</strong> Local history, cemeteries and recipes</a>
+    <a class="task" href="/join/"><strong>Join or pay dues</strong> $20 individual, $30 family, free at age 80</a>
+  </div>
+</section>
+{% endblock content %}

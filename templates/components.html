@@ -1,0 +1,51 @@
+{#- Photo from static/images/, shrunk to fit `width` (never enlarged). Links to nothing. -#}
+{% component photo(name: string, alt: string, width = 800, eager = false) %}
+{%- set img = resize_image(path="images/" ~ name ~ ".webp", width=width, height=width, op="fit", format="webp", quality=82) -%}
+<img class="photo" src="{{ img.url }}" width="{{ img.width }}" height="{{ img.height }}" alt="{{ alt }}" loading="{{ 'eager' if eager else 'lazy' }}" decoding="async">
+{% endcomponent photo %}
+
+{#- Gallery photo: cropped to 4:3, tap for the full picture, caption underneath. -#}
+{% component thumb(name: string, caption: string) %}
+{%- set img = resize_image(path="images/" ~ name ~ ".webp", width=640, height=480, op="fill", format="webp", quality=80) -%}
+<figure>
+  <a href="/images/{{ name }}.webp"><img src="{{ img.url }}" width="640" height="480" alt="{{ caption }} (tap to enlarge)" loading="lazy" decoding="async"></a>
+  <figcaption aria-hidden="true">{{ caption }}</figcaption>
+</figure>
+{% endcomponent thumb %}
+
+{#- One event from data/events.toml. -#}
+{% component event(e: map) %}
+{%- set last = e.end_date or e.date -%}
+<article class="event" data-last-day="{{ last | date(format='%Y%m%d') }}">
+  <div class="event-date" aria-hidden="true">
+    <span class="month">{{ e.date | date(format="%b") }}</span>
+    <span class="day">{{ e.date | date(format="%-d") }}</span>
+    <span class="year">{{ e.date | date(format="%Y") }}</span>
+  </div>
+  <div>
+    <h3>{{ e.title }}</h3>
+    <p class="event-when">{{ e.when or (e.date | date(format="%A, %B %-d, %Y")) }}{% if e.time %}, {{ e.time }}{% endif %}</p>
+    <p>{{ e.place }}</p>
+    <p>{{ e.details }}</p>
+    {%- if e.link %}
+    <p><a href="{{ e.link }}">{{ e.link_text }}</a></p>
+    {%- endif %}
+  </div>
+</article>
+{% endcomponent event %}
+
+{#- Everything still to come, soonest first, with a friendly note when the list is empty. -#}
+{% component upcoming(events: array) %}
+{%- set today = now() | date(format="%Y%m%d") | int -%}
+<div data-upcoming>
+  {%- set_global count = 0 %}
+  {%- for e in events | sort(attribute="date") %}
+  {%- set last = e.end_date or e.date %}
+  {%- if last | date(format="%Y%m%d") | int >= today %}
+  {%- set_global count = count + 1 %}
+  {{ <event e={e} /> }}
+  {%- endif %}
+  {%- endfor %}
+  <p data-no-events{% if count > 0 %} hidden{% endif %}>We are planning our next programs now. Please check back soon, or see the <a href="/newsletters/">latest newsletter</a>.</p>
+</div>
+{% endcomponent upcoming %}

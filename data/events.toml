@@ -1,0 +1,72 @@
+# EVENTS
+#
+# To add an event, copy one block, paste it anywhere in this file, and change the details.
+# Order does not matter. Events move from "Upcoming" to "Recent" by themselves.
+#
+#   title     the name of the event
+#   date      year-month-day, with the quotes: "2027-03-18"
+#   time      optional, e.g. "7:00 pm"
+#   place     where it is, with the address if people may not know it
+#   details   a sentence or two
+#
+# Optional, for something that runs over several days:
+#   end_date  the last day, "2027-02-22"
+#   when      replaces the automatic date text, e.g. "Mondays, January 11 to February 22"
+#
+# Optional link:  link = "https://..."   and   link_text = "Register for the class"
+
+[[event]]
+title = "Hand Embroidery Social"
+date = "2027-01-11"
+end_date = "2027-02-22"
+when = "Mondays, January 11 to February 22, 2027 (no class January 18)"
+time = "12:30 to 3:00 pm"
+place = "Log Cabin, 210 Milton Avenue, Alpharetta"
+details = "A relaxed, open studio for stitchers of all levels, ages 16 and up, with Reena Vashist. Bring your own project and supplies. $40 for Alpharetta residents, $60 for non-residents. Register with the City of Alpharetta, class #38097."
+link = "https://www.alpharetta.ga.us/recreation-arts-guides"
+link_text = "Find registration in the City’s activity guide"
+
+[[event]]
+title = "Annual Holiday Luncheon"
+date = "2026-12-06"
+place = "Log Cabin, 210 Milton Avenue, Alpharetta"
+details = "Our traditional holiday meal together."
+
+[[event]]
+title = "Cookies and Story Time with Santa and Mrs. Claus"
+date = "2026-11-15"
+place = "Mansell House, 1835 Old Milton Parkway, Alpharetta"
+details = "Stories, cookies and pictures with Santa in the Mansell House, decorated for the holidays."
+
+[[event]]
+title = "Martin-Camp Cemetery Clean-up"
+date = "2026-10-25"
+time = "1:00 to 4:00 pm"
+place = "Founders Parkway, Alpharetta"
+details = "Volunteers cleared one of the area’s oldest cemeteries, where the first marked grave dates to 1848."
+
+[[event]]
+title = "A Victorian Halloween: Creatures and Myths"
+date = "2026-10-15"
+place = "Log Cabin, 210 Milton Avenue, Alpharetta"
+details = "Dr. Phillip Guerty, Associate Professor of History at the University of North Georgia, on how the Victorians understood a rapidly changing world, and how old supernatural beliefs survived."
+
+[[event]]
+title = "Stories from Our Community: A Local Authors Night"
+date = "2026-08-20"
+time = "6:30 pm"
+place = "Mansell House, 1835 Old Milton Parkway, Alpharetta"
+details = "Local authors Rena Olsen, Bob Meyers, Mike Diaz and Connie Mashburn shared their books and the stories behind them."
+
+[[event]]
+title = "America250 Author Panel and Book Signing"
+date = "2026-07-26"
+time = "2:00 pm"
+place = "Poe & Company Bookstore, Milton"
+details = "Five historical writers on the people and struggles that shaped America’s first 250 years, with the Daughters of the American Revolution and the Milton Historical Society."
+
+[[event]]
+title = "General George Washington: A Brief Study in Command"
+date = "2026-05-21"
+place = "Mansell House, 1835 Old Milton Parkway, Alpharetta"
+details = "Col. Curtis Boren examined Washington’s record as commander of the Continental Army."

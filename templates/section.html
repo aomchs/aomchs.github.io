@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ section.title }}</h1>
+<div class="prose">{{ section.content | safe }}</div>
+{%- if section.pages %}
+<section>
+  <h2>{{ section.extra.pages_title }}</h2>
+  <div class="tasks">
+    {%- for p in section.pages %}
+    <a class="task" href="{{ p.path }}"><strong>{{ p.title }}</strong> {{ p.description }}</a>
+    {%- endfor %}
+  </div>
+</section>
+{%- endif %}
+{% endblock content %}

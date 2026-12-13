@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+{%- if page.ancestors | length > 1 %}
+{%- set parent = get_section(path=page.ancestors | last) %}
+<a class="back-link" href="{{ parent.path }}">← Back to {{ parent.title }}</a>
+{%- endif %}
+<h1>{{ page.title }}</h1>
+<div class="prose">{{ page.content | safe }}</div>
+{% block extra %}
+{%- if page.extra?.gallery %}
+<section>
+  <h2>{{ page.extra.gallery_title }}</h2>
+  <p>Tap any photo to see it larger.</p>
+  <div class="gallery">
+    {%- for g in page.extra.gallery %}
+    {{ <thumb name={g.image} caption={g.caption} /> }}
+    {%- endfor %}
+  </div>
+</section>
+{%- endif %}
+{% endblock extra %}
+{% endblock content %}

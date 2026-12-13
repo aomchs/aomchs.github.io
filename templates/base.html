@@ -1,0 +1,95 @@
+{%- set here = current_path or "/" -%}
+{%- if page -%}
+  {%- set title = page.title ~ " | " ~ config.title -%}
+  {%- set description = page.description or config.description -%}
+{%- elif section and section.path != "/" -%}
+  {%- set title = section.title ~ " | " ~ config.title -%}
+  {%- set description = section.description or config.description -%}
+{%- else -%}
+  {%- set title = config.title -%}
+  {%- set description = config.description -%}
+{%- endif -%}
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ description }}">
+  <meta property="og:title" content="{{ title }}">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:image" content="{{ get_url(path='images/mansell-house.webp') }}">
+  {%- if current_url %}
+  <link rel="canonical" href="{{ current_url }}">
+  {%- endif %}
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/lexend.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/bootstrap.min.css">
+  <link rel="stylesheet" href="{{ get_url(path='site.css', cachebust=true) }}">
+  <script>
+    document.documentElement.classList.add('js')
+    try { document.documentElement.dataset.text = localStorage.getItem('text-size') || 'normal' } catch (e) {}
+  </script>
+  <script type="module" src="{{ get_url(path='js/site.js', cachebust=true) }}"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  {%- if config.extra.notice %}
+  <div class="notice"><div class="container"><p>{{ config.extra.notice }}</p></div></div>
+  {%- endif %}
+
+  <header class="site-header">
+    <div class="container masthead">
+      <a class="brand" href="/">{% include "partials/mark.html" %}<span>Alpharetta &amp; Old Milton County Historical&nbsp;Society</span></a>
+      <div class="text-size" role="group" aria-label="Text size">
+        <span>Text size</span>
+        <button type="button" data-text-size="normal" aria-label="Normal text">A</button>
+        <button type="button" data-text-size="large" aria-label="Large text">A</button>
+        <button type="button" data-text-size="largest" aria-label="Largest text">A</button>
+      </div>
+    </div>
+    <nav class="site-nav" aria-label="Main">
+      <div class="container">
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20"/></svg>
+          Menu
+        </button>
+        <ul id="menu">
+          {%- for item in config.extra.nav.main %}
+          <li><a href="{{ item.link }}"{% if here is starting_with(pat=item.link) %} aria-current="{% if here == item.link %}page{% else %}true{% endif %}"{% endif %}>{{ item.name }}</a></li>
+          {%- endfor %}
+          <li><a href="/join/"{% if here is starting_with(pat="/join/") %} aria-current="page"{% endif %}>Join Us</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="container">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="split">
+        <div>
+          <h2>Contact us</h2>
+          <p>Archives and research: <a href="tel:+1{{ config.extra.archives.phone }}">{{ config.extra.archives.phone }}</a><br>
+            Venue rentals: <a href="tel:+1{{ config.extra.rentals.phone }}">{{ config.extra.rentals.phone }}</a><br>
+            Email: <a href="mailto:{{ config.extra.email }}">{{ config.extra.email }}</a></p>
+          <p>Mailing address:<br>1835 Old Milton Parkway<br>Alpharetta, GA 30009</p>
+        </div>
+        <div class="footer-links">
+          <h2>Quick links</h2>
+          <ul>
+            <li><a href="/events/">Upcoming events</a></li>
+            <li><a href="/visit/">Hours and directions</a></li>
+            <li><a href="/newsletters/">Newsletters</a></li>
+            <li><a href="/join/">Become a member or pay dues</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="mb-0">© {{ now() | date(format="%Y") }} {{ config.author }} A 501(c)(3) non-profit organization.</p>
+    </div>
+  </footer>
+</body>
+</html>
