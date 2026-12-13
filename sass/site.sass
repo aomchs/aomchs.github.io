@@ -523,8 +523,16 @@ figcaption
   padding-block: 1.75rem
   border-top: 2px solid var(--line)
 
+  // Side by side, with the text right next to the photo however narrow the photo is.
   @media (min-width: 768px)
-    grid-template-columns: 21rem 1fr
+    display: flex
+
+    .photos
+      flex: 0 1 auto
+      max-width: 21rem
+
+    .entry-text
+      flex: 1 1 0
 
   p:last-child
     margin-bottom: 0
@@ -545,6 +553,45 @@ figcaption
     aspect-ratio: 4 / 3
     object-fit: cover
     border-radius: .375rem
+
+.shop
+  display: grid
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr))
+  gap: 1rem
+
+.shop-item
+  display: flex
+  flex-wrap: wrap
+  align-content: flex-start
+  gap: .75rem 1rem
+  padding: 1rem
+  border: 2px solid var(--line)
+  border-radius: .5rem
+
+  h2
+    margin-bottom: .25rem
+    font-size: 1.15rem
+    line-height: 1.3
+
+  p
+    margin-bottom: .25rem
+
+  .price
+    font-weight: 700
+
+.shop-photo
+  flex: 0 0 auto
+  width: 6rem
+
+  @media (min-width: 576px)
+    width: 7.5rem
+
+  img
+    width: 100%
+
+.shop-info
+  flex: 1 1 8rem
+  min-width: 0
 
 // Full-screen photo viewer, built by js/site.js.
 html:has(.viewer[open])

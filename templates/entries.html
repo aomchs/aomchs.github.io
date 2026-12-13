@@ -1,18 +1,17 @@
 {% extends "page.html" %}
-{#- A list of photo + text entries from [[extra.entries]] (buildings, families, officials, gift shop). -#}
+{#- A list of photo + text entries from [[extra.entries]] (buildings, families, officials, athletes). -#}
 {% block extra %}
 {%- for e in page.extra.entries %}
 <article class="entry">
+  {%- if e.photos %}
   <div class="photos">
-    {%- for p in e.photos or [] %}
+    {%- for p in e.photos %}
     {{ <photo name={p.image} alt={p.alt} width={640} /> }}
     {%- endfor %}
   </div>
-  <div>
+  {%- endif %}
+  <div class="entry-text">
     <h2>{{ e.title }}{% if e.year %} <span class="text-nowrap">({{ e.year }})</span>{% endif %}</h2>
-    {%- if e.price %}
-    <p><strong>{{ e.price }}</strong></p>
-    {%- endif %}
     {{ e.text | markdown | safe }}
   </div>
 </article>

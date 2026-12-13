@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{#- Gift shop: items first as compact cards, then how to buy (the page's text). -#}
+{% block content %}
+<h1>{{ page.title }}</h1>
+<p class="lead">Local history books and gifts. Call <a class="text-nowrap" href="tel:+1{{ config.extra.archives.phone }}">{{ config.extra.archives.phone }}</a> to check prices and stock, or see <a href="#how-to-buy">how to buy</a>.</p>
+<div class="shop">
+  {%- for e in page.extra.entries %}
+  <article class="shop-item">
+    <div class="shop-photo">
+      {%- for p in e.photos %}
+      {{ <photo name={p.image} alt={p.alt} width={400} /> }}
+      {%- endfor %}
+    </div>
+    <div class="shop-info">
+      <h2>{{ e.title }}</h2>
+      <p class="price">{{ e.price }}</p>
+      {{ e.text | markdown | safe }}
+    </div>
+  </article>
+  {%- endfor %}
+</div>
+<section class="prose">{{ page.content | safe }}</section>
+{% endblock content %}

@@ -1,7 +1,7 @@
 +++
 title = "Gift Shop"
 description = "Books on Alpharetta and old Milton County history, cemeteries, marriages and recipes."
-template = "entries.html"
+template = "shop.html"
 aliases = ["gift_shop.htm"]
 
 [[extra.entries]]
@@ -65,7 +65,7 @@ photos = [{ image = "courthouse-print", alt = "Color drawing of the brick courth
 text = "Drawn in color by Emily James, showing the courthouse about 1877. Approximately 14 by 20 inches."
 +++
 
-## How to buy
+## How to buy {#how-to-buy}
 
 **In person:** the shop is in the archives, in the basement of the [Log Cabin](/visit/), 210 Milton Avenue. It is open Tuesdays and Thursdays, 10:30 am to 2:30 pm.
 
