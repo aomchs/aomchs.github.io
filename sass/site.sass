@@ -693,17 +693,35 @@ html:has(.viewer[open])
     li
       grid-template-columns: 1fr
 
+// Every table: green heading row, striped rows, room around the text.
 table
   width: 100%
-  margin-block: 1rem
+  margin-block: 1rem 1.5rem
+  border: 2px solid var(--green)
   border-collapse: collapse
 
 th,
 td
-  padding: .65rem .75rem .65rem 0
-  border-bottom: 1px solid var(--line)
+  padding: .7rem 1rem
   text-align: left
   vertical-align: top
+
+thead th
+  background: var(--green)
+  color: #fff
+  font-weight: 700
+
+tbody tr
+  border-top: 1px solid var(--line)
+
+  &:nth-child(even)
+    background: var(--tint)
+
+// The first column names the row.
+tbody th,
+tbody td:first-child
+  color: var(--green-dark)
+  font-weight: 700
 
 .field
   margin-bottom: 1rem
