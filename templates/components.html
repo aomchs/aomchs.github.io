@@ -4,11 +4,11 @@
 <img class="photo" src="{{ img.url }}" width="{{ img.width }}" height="{{ img.height }}" alt="{{ alt }}" loading="{{ 'eager' if eager else 'lazy' }}" decoding="async">
 {% endcomponent photo %}
 
-{#- Gallery photo: cropped to 4:3, tap for the full picture, caption underneath. -#}
+{#- Gallery photo: cropped to 4:3, opens in the photo viewer (js/site.js), caption underneath. -#}
 {% component thumb(name: string, caption: string) %}
 {%- set img = resize_image(path="images/" ~ name ~ ".webp", width=640, height=480, op="fill", format="webp", quality=80) -%}
 <figure>
-  <a href="/images/{{ name }}.webp"><img src="{{ img.url }}" width="640" height="480" alt="{{ caption }} (tap to enlarge)" loading="lazy" decoding="async"></a>
+  <a href="/images/{{ name }}.webp"><img src="{{ img.url }}" width="640" height="480" alt="{{ caption }} (enlarge photo)" loading="lazy" decoding="async"></a>
   <figcaption aria-hidden="true">{{ caption }}</figcaption>
 </figure>
 {% endcomponent thumb %}
