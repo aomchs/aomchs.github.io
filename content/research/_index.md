@@ -35,193 +35,30 @@ Drop in for quick questions. For longer research, please make an appointment. Yo
 
 We have more than 200 family histories, mostly of families with roots in Alpharetta, old Milton County and nearby. If you can add to them, we would be glad to hear from you. The families include:
 
-<ul class="columns">
-<li>Adams</li>
-<li>Alexander</li>
-<li>Allen</li>
-<li>Anderson</li>
-<li>Autrey</li>
-<li>Babb</li>
-<li>Bagley</li>
-<li>Bagwell</li>
-<li>Ballew</li>
-<li>Bates</li>
-<li>Bearden</li>
-<li>Benson</li>
-<li>Birt</li>
-<li>Brannan</li>
-<li>Broadwell</li>
-<li>Brooke</li>
-<li>Brooks</li>
-<li>Brumbelow</li>
-<li>Buice</li>
-<li>Burgess</li>
-<li>Burnett</li>
-<li>Burton</li>
-<li>Byers</li>
-<li>Cagle</li>
-<li>Camp</li>
-<li>Carroll</li>
-<li>Castleberry</li>
-<li>Chaffin</li>
-<li>Chatham</li>
-<li>Chester</li>
-<li>Childers</li>
-<li>Christopher</li>
-<li>Clement</li>
-<li>Coalson</li>
-<li>Cobb</li>
-<li>Cogburn</li>
-<li>Coleman</li>
-<li>Collins</li>
-<li>Cowart</li>
-<li>Creel</li>
-<li>Crisler</li>
-<li>Cross</li>
-<li>Cunningham</li>
-<li>Dangar</li>
-<li>Darnell</li>
-<li>Davis</li>
-<li>Day</li>
-<li>Dempsey</li>
-<li>Devore</li>
-<li>Dillard</li>
-<li>Dinsmore</li>
-<li>Dodd/Dodds</li>
-<li>Dorris</li>
-<li>Eison</li>
-<li>Emerson</li>
-<li>Ezzard</li>
-<li>Farr</li>
-<li>Farris</li>
-<li>Fields</li>
-<li>Fife</li>
-<li>Findley</li>
-<li>Fitch</li>
-<li>Foster</li>
-<li>Fowler</li>
-<li>Francis</li>
-<li>Fricks</li>
-<li>Fuller</li>
-<li>Garrett</li>
-<li>Garrison</li>
-<li>Gibson</li>
-<li>Griffin</li>
-<li>Goswick</li>
-<li>Groover</li>
-<li>Hagood/Haygood</li>
-<li>Harbin/Harben</li>
-<li>Harris</li>
-<li>Haynes</li>
-<li>Hembree</li>
-<li>Holbrook</li>
-<li>Holcombe</li>
-<li>Hood</li>
-<li>Hook</li>
-<li>Hopkins</li>
-<li>House</li>
-<li>Howard</li>
-<li>Huddleston</li>
-<li>Hughes</li>
-<li>Hunter</li>
-<li>Hyde</li>
-<li>Irwin</li>
-<li>Jameson</li>
-<li>Johnson</li>
-<li>Jones</li>
-<li>Kent</li>
-<li>Kirby</li>
-<li>Kirk</li>
-<li>Knight</li>
-<li>Lackey</li>
-<li>Land</li>
-<li>Lankford</li>
-<li>Lawson</li>
-<li>Lee</li>
-<li>Logan</li>
-<li>Mabry</li>
-<li>Maddox</li>
-<li>Manning</li>
-<li>Mansell</li>
-<li>Martin</li>
-<li>Mashburn</li>
-<li>Mauldin</li>
-<li>Mayfield</li>
-<li>Maxwell</li>
-<li>McCullough</li>
-<li>McGinnis</li>
-<li>Moore</li>
-<li>Morris</li>
-<li>Morton</li>
-<li>Mosteller</li>
-<li>Moulder</li>
-<li>Nalley</li>
-<li>Nesbit</li>
-<li>Newton</li>
-<li>Nix</li>
-<li>Norman</li>
-<li>Oliver</li>
-<li>Pace</li>
-<li>Paris</li>
-<li>Parsons</li>
-<li>Payne</li>
-<li>Perkins</li>
-<li>Perry</li>
-<li>Peterson</li>
-<li>Phillips</li>
-<li>Pinkerton</li>
-<li>Pool/Poole</li>
-<li>Porter</li>
-<li>Purcell</li>
-<li>Rainwater</li>
-<li>Ramsey</li>
-<li>Reavis</li>
-<li>Reece/Reese</li>
-<li>Reeves</li>
-<li>Roberts</li>
-<li>Robinson</li>
-<li>Roe</li>
-<li>Rogers</li>
-<li>Roper</li>
-<li>Roundtree</li>
-<li>Rowe</li>
-<li>Rucker</li>
-<li>Rusk</li>
-<li>Sanderson</li>
-<li>Self</li>
-<li>Shaw</li>
-<li>Shirley</li>
-<li>Sims</li>
-<li>Singley</li>
-<li>Smith</li>
-<li>Spence</li>
-<li>Spruill/Spruell</li>
-<li>Stephens</li>
-<li>Stowe</li>
-<li>Strickland</li>
-<li>Sullivan</li>
-<li>Tatum</li>
-<li>Teasley</li>
-<li>Thompson</li>
-<li>Trammell</li>
-<li>Tribble</li>
-<li>Tucker</li>
-<li>Turner</li>
-<li>Upshaw</li>
-<li>Waldrop/Waldrip</li>
-<li>Walker</li>
-<li>Wallace</li>
-<li>Wasson</li>
-<li>Waters</li>
-<li>Watkins</li>
-<li>Weatherford</li>
-<li>Webb</li>
-<li>Willingham</li>
-<li>Wills</li>
-<li>Wood</li>
-<li>Wright</li>
-<li>Young</li>
-</ul>
+| Letter | Families |
+|---|---|
+| A | Adams, Alexander, Allen, Anderson, Autrey |
+| B | Babb, Bagley, Bagwell, Ballew, Bates, Bearden, Benson, Birt, Brannan, Broadwell, Brooke, Brooks, Brumbelow, Buice, Burgess, Burnett, Burton, Byers |
+| C | Cagle, Camp, Carroll, Castleberry, Chaffin, Chatham, Chester, Childers, Christopher, Clement, Coalson, Cobb, Cogburn, Coleman, Collins, Cowart, Creel, Crisler, Cross, Cunningham |
+| D | Dangar, Darnell, Davis, Day, Dempsey, Devore, Dillard, Dinsmore, Dodd/Dodds, Dorris |
+| E | Eison, Emerson, Ezzard |
+| F | Farr, Farris, Fields, Fife, Findley, Fitch, Foster, Fowler, Francis, Fricks, Fuller |
+| G | Garrett, Garrison, Gibson, Goswick, Griffin, Groover |
+| H | Hagood/Haygood, Harbin/Harben, Harris, Haynes, Hembree, Holbrook, Holcombe, Hood, Hook, Hopkins, House, Howard, Huddleston, Hughes, Hunter, Hyde |
+| I | Irwin |
+| J | Jameson, Johnson, Jones |
+| K | Kent, Kirby, Kirk, Knight |
+| L | Lackey, Land, Lankford, Lawson, Lee, Logan |
+| M | Mabry, Maddox, Manning, Mansell, Martin, Mashburn, Mauldin, Maxwell, Mayfield, McCullough, McGinnis, Moore, Morris, Morton, Mosteller, Moulder |
+| N | Nalley, Nesbit, Newton, Nix, Norman |
+| O | Oliver |
+| P | Pace, Paris, Parsons, Payne, Perkins, Perry, Peterson, Phillips, Pinkerton, Pool/Poole, Porter, Purcell |
+| R | Rainwater, Ramsey, Reavis, Reece/Reese, Reeves, Roberts, Robinson, Roe, Rogers, Roper, Roundtree, Rowe, Rucker, Rusk |
+| S | Sanderson, Self, Shaw, Shirley, Sims, Singley, Smith, Spence, Spruill/Spruell, Stephens, Stowe, Strickland, Sullivan |
+| T | Tatum, Teasley, Thompson, Trammell, Tribble, Tucker, Turner |
+| U | Upshaw |
+| W | Waldrop/Waldrip, Walker, Wallace, Wasson, Waters, Watkins, Weatherford, Webb, Willingham, Wills, Wood, Wright |
+| Y | Young |
 
 ## Milton County records {#records}
 

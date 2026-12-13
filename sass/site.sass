@@ -381,6 +381,11 @@ main address
   @media (min-width: 768px)
     grid-template-columns: 1fr 1fr
 
+// Cards with a lot in them: stay stacked until there is plenty of width.
+.split-wide
+  @media (max-width: 1099.98px)
+    grid-template-columns: minmax(0, 1fr)
+
 .photo
   max-width: 100%
   height: auto
@@ -749,11 +754,16 @@ table
   width: 100%
   margin-block: .3rem .5rem
   border: 2px solid var(--green)
-  border-collapse: collapse
+  border-radius: .5rem
+  // Rounded corners need separate borders, so the row lines are drawn on the cells.
+  border-collapse: separate
+  border-spacing: 0
+  overflow: hidden
 
 th,
 td
   padding: .4rem .75rem
+  border: 0
   text-align: left
   vertical-align: top
 
@@ -762,11 +772,11 @@ thead th
   color: #fff
   font-weight: 700
 
-tbody tr
-  border-top: 1px solid var(--line)
+tbody tr:nth-child(even)
+  background: var(--tint)
 
-  &:nth-child(even)
-    background: var(--tint)
+tbody tr + tr > *
+  border-top: 1px solid var(--line)
 
 // The first column names the row.
 tbody th,
