@@ -6,20 +6,26 @@
 <h1>{{ page.title }}</h1>
 <div class="prose">{{ page.content | safe }}</div>
 
-<div class="panel panel-tint">
-  <h2>Latest issue: {{ latest.name }}</h2>
+{%- set season = latest.name | split(pat=" ") | first %}
+<div class="latest-issue {{ season | lower }}">
+  <p class="label">Latest issue</p>
+  <h2>{{ latest.name }}</h2>
   {%- if latest.inside %}
-  <p>{{ latest.inside }}</p>
+  <p><strong>Inside:</strong> {{ latest.inside }}</p>
   {%- endif %}
-  <p><a class="btn-solid theme-primary" href="/{{ latest.file | urlencode }}">Read the {{ latest.name }} newsletter</a></p>
-  <p>PDF, {{ latest.size }}</p>
+  <a class="btn-solid theme-primary" href="/{{ latest.file | urlencode }}">Read the {{ latest.name }} issue</a>
 </div>
 
 <section aria-labelledby="back-issues">
   <h2 id="back-issues">Back issues</h2>
-  <ul class="doc-list">
+  <ul class="issues">
     {%- for n in all[1:] %}
-    <li><a href="{% if n.link %}{{ n.link }}{% else %}/{{ n.file | urlencode }}{% endif %}">{{ n.name }}</a> <span class="size">{% if n.size %}PDF, {{ n.size }}{% else %}Google Drive{% endif %}</span></li>
+    {%- set season = n.name | split(pat=" ") | first %}
+    <li><a class="issue {{ season | lower }}" href="{% if n.link %}{{ n.link }}{% else %}/{{ n.file | urlencode }}{% endif %}">
+      <span class="season">{{ season }}</span>
+      <span class="year">{{ n.name | replace(from=season ~ " ", to="") }}</span>
+      <span class="read">Read issue</span>
+    </a></li>
     {%- endfor %}
   </ul>
 </section>
@@ -28,7 +34,7 @@
   <h2 id="special">Milton High School’s 100th anniversary</h2>
   <ul class="doc-list">
     <li><a href="https://www.youtube.com/watch?v=ZPKHGkkLlpc">Watch the anniversary documentary</a> <span class="size">YouTube</span></li>
-    <li><a href="/100th_Anniversary_MHS_History.pdf">Read the 100-year school history</a> <span class="size">PDF, 54 MB, slow to open</span></li>
+    <li><a href="/100th_Anniversary_MHS_History.pdf">Read the 100-year school history</a> <span class="size">PDF, may be slow to open</span></li>
   </ul>
 </section>
 {% endblock content %}

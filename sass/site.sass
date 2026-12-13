@@ -431,6 +431,72 @@ figcaption
     justify-self: start
     width: 6rem
 
+// Each season has its own color, used as the stripe on newsletter cards.
+.winter
+  --season: #2f6690
+
+.spring
+  --season: #4b7f2c
+
+.summer
+  --season: #c28a00
+
+.fall
+  --season: #b04a1e
+
+.latest-issue
+  padding: 1.5rem
+  border: 2px solid var(--line)
+  border-left: .75rem solid var(--season, var(--green))
+  border-radius: .5rem
+  background: var(--tint)
+
+  .label
+    margin-bottom: .25rem
+    font-weight: 700
+
+  h2
+    font-size: clamp(1.7rem, 1.4rem + 1.4vw, 2.2rem)
+
+.issues
+  display: grid
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 11rem), 1fr))
+  gap: 1rem
+  list-style: none
+  margin: 0
+  padding: 0
+
+.issue
+  display: flex
+  flex-direction: column
+  height: 100%
+  padding: 1rem 1.25rem
+  border: 2px solid var(--line)
+  border-top: .6rem solid var(--season, var(--green))
+  border-radius: .5rem
+  background: #fff
+  color: var(--ink)
+  text-decoration: none
+
+  .season
+    font-size: 1.35rem
+    font-weight: 700
+    line-height: 1.25
+    color: var(--green-dark)
+
+  .year
+    font-size: 1.15rem
+
+  .read
+    margin-top: .6rem
+    font-weight: 600
+    color: #14557a
+    text-decoration: underline
+
+  &:hover
+    background: var(--tint)
+    border-color: var(--season, var(--green))
+
 .doc-list
   list-style: none
   margin: 0

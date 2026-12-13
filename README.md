@@ -21,7 +21,7 @@ Past events move from "Upcoming" to "Recent" on their own. Nothing is hidden beh
 
 ## Writing for our visitors
 
-Many are older and on phones. Please keep the large type, put facts on the page rather than in a PDF or a picture, say what a link leads to, and note the size of any PDF.
+Many are older and on phones. Please keep the large type, put facts on the page rather than in a PDF or a picture, say what a link leads to, and say when a link opens a PDF.
 
 ## How it works
 
