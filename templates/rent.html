@@ -101,13 +101,21 @@
 <section aria-labelledby="pay">
   <h2 id="pay">Pay for a Mansell House rental</h2>
   <div class="split">
-    <div>
+    <div class="panel pay-card">
       <h3>By check</h3>
-      <p>Make it out to <strong>AOMCHS</strong> and mail it to:</p>
+      <p>No processing charge. Please confirm your date with us before paying.</p>
+      <table>
+        <tbody>
+          <tr><th scope="row">Deposit</th><td>$700</td></tr>
+          <tr><th scope="row">Rental</th><td>$1,400</td></tr>
+          <tr><th scope="row">Deposit and rental</th><td>$2,100</td></tr>
+        </tbody>
+      </table>
+      <p>Make your check out to <strong>AOMCHS</strong> and write your event date on it. Mail it to:</p>
       <address>AOMCHS<br>1835 Old Milton Parkway<br>Alpharetta, GA 30009</address>
-      <p>You can also drop it off at the Mansell House by appointment.</p>
+      <p>Or drop it off at the Mansell House by appointment. Call <a class="text-nowrap" href="tel:+1{{ r.phone }}">{{ r.phone }}</a>.</p>
     </div>
-    <form class="panel" action="https://www.paypal.com/cgi-bin/webscr" method="post">
+    <form class="panel pay-card" action="https://www.paypal.com/cgi-bin/webscr" method="post">
       <h3>Online, by credit card or PayPal</h3>
       <p>Please confirm your date with us before paying. Online prices include a 3% processing charge.</p>
       <input type="hidden" name="cmd" value="_s-xclick">
