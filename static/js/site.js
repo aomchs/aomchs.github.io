@@ -41,8 +41,8 @@ if (photos.length && window.HTMLDialogElement) {
     <div class="viewer-strip" tabindex="-1"></div>
     <p class="viewer-caption" aria-live="polite"></p>
     <div class="viewer-buttons">
-      <button type="button" data-step="-1">← Previous</button>
-      <button type="button" data-step="1">Next →</button>
+      <button type="button" data-step="-1">Previous</button>
+      <button type="button" data-step="1">Next</button>
     </div>`
   document.body.append(viewer)
 
