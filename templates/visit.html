@@ -14,6 +14,7 @@
     <address>{{ cabin.street }}<br>{{ cabin.city }}</address>
     <p>Phone: <a class="phone" href="tel:+1{{ a.phone }}">{{ a.phone }}</a><br>Email: <a class="phone phone-email" href="mailto:{{ a.email }}">{{ a.email | replace(from="@", to="<wbr>@") | safe }}</a></p>
     <p><a class="btn-solid theme-primary" href="{{ cabin.map }}">Directions to the Log Cabin</a></p>
+    <iframe class="map" title="Map of the Log Cabin" loading="lazy" src="https://maps.google.com/maps?q={{ cabin.street | urlencode }}%2C%20{{ cabin.city | urlencode }}&amp;output=embed"></iframe>
     <h3>When you get there</h3>
     <p>The cabin is in the Milton Avenue park, across from the school on the old Milton High School site. The archives are in the basement.</p>
     <p>You are welcome to drop in during open hours. For longer research, please make an appointment first.</p>
@@ -27,6 +28,7 @@
     <address>{{ mansell.street }}<br>{{ mansell.city }}</address>
     <p>Phone: <a class="phone" href="tel:+1{{ r.phone }}">{{ r.phone }}</a><br>Email: <a class="phone phone-email" href="mailto:{{ r.email }}">{{ r.email | replace(from="@", to="<wbr>@") | safe }}</a></p>
     <p><a class="btn-solid theme-primary" href="{{ mansell.map }}">Directions to the Mansell House</a></p>
+    <iframe class="map" title="Map of the Mansell House" loading="lazy" src="https://maps.google.com/maps?q={{ mansell.street | urlencode }}%2C%20{{ mansell.city | urlencode }}&amp;output=embed"></iframe>
     <h3>Driving directions</h3>
     <ol>
       <li>Take Georgia 400 to Old Milton Parkway (Exit 10).</li>

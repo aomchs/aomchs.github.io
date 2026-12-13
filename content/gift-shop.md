@@ -71,4 +71,4 @@ text = "Drawn in color by Emily James, showing the courthouse about 1877. Approx
 
 **By mail:** print the [order form](/order_form.pdf) (PDF) and mail it with a check or money order made out to AOMCHS, 1835 Old Milton Parkway, Alpharetta, GA 30009. The form lists a few more items. Postage is $3 for books.
 
-**Please call [770-231-7158](tel:+17702317158) first** to check the price and that we have your item.
+**Please call [770-231-7158](tel:+17702317158) first** to check the price and that we have your item. You can also call Stephanie Andersson at [972-921-4498](tel:+19729214498) to make sure the shop will be open.

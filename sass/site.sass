@@ -85,6 +85,8 @@ h3
 a:focus-visible,
 button:focus-visible,
 select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
 input:focus-visible
   outline: 4px solid var(--gold)
   outline-offset: 2px
@@ -793,7 +795,8 @@ tbody td:first-child
     font-weight: 600
 
   input,
-  select
+  select,
+  textarea
     width: 100%
     min-height: 3rem
     padding: .5rem .75rem
@@ -802,6 +805,37 @@ tbody td:first-child
     background: #fff
     color: var(--ink)
     font-size: 1rem
+
+.form-grid
+  display: grid
+  column-gap: 2rem
+
+  @media (min-width: 768px)
+    grid-template-columns: 1fr 1fr
+
+// Photos by room: tap a name to open its photos.
+.more-photos
+  margin-top: .75rem
+  border: 2px solid var(--line)
+  border-radius: .5rem
+
+  summary
+    padding: .75rem 1rem
+    color: var(--green-dark)
+    font-size: 1.15rem
+    font-weight: 700
+    cursor: pointer
+
+  .gallery
+    padding: .5rem 1rem 1rem
+
+.map
+  display: block
+  width: 100%
+  height: 16rem
+  margin-bottom: .6rem
+  border: 2px solid var(--line)
+  border-radius: .5rem
 
 // ---------------------------------------------------------------- footer
 

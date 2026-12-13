@@ -3,6 +3,19 @@ title = "The story of Alpharetta and Milton County"
 description = "From Cherokee land to county seat, cotton town and modern city."
 weight = 1
 aliases = ["Alpharetta_Old-Milton-County.htm"]
+
+[extra]
+gallery_title = "More photos of old Alpharetta"
+gallery = [
+  { image = "ox-wagon", caption = "Ox and wagon on Main Street" },
+  { image = "wagon-crowd", caption = "A crowd with horses and wagons" },
+  { image = "courthouse-line", caption = "A crowd near the courthouse" },
+  { image = "courthouse-milton-ave", caption = "The old Milton County Courthouse" },
+  { image = "perry-pinion", caption = "Perry Pinion riding back from the mill" },
+  { image = "courthouse-marker", caption = "Old Milton County historic marker" },
+  { image = "old-city-hall", caption = "The old city hall" },
+  { image = "city-hall-demolition", caption = "Taking down the old city hall" },
+]
 +++
 
 ## A new county

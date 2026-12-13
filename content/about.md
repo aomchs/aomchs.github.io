@@ -8,6 +8,9 @@ gallery_title = "Heritage programs"
 gallery = [
   { image = "heritage-1", caption = "Showing children tools of farm life" },
   { image = "heritage-2", caption = "Sewing on a treadle machine" },
+  { image = "heritage-3", caption = "Hanging out the wash" },
+  { image = "heritage-4", caption = "In period dress at the cabin" },
+  { image = "heritage-5", caption = "Sweeping with a handmade broom" },
   { image = "heritage-10", caption = "Splitting wood by hand" },
   { image = "heritage-8", caption = "Chinking the logs" },
   { image = "heritage-story", caption = "Storytelling in the Log Cabin" },
