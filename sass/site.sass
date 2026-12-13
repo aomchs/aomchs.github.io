@@ -118,6 +118,10 @@ input:focus-visible
   background: #fff
   color: var(--green)
 
+// Buttons with an icon before the words.
+.social
+  gap: .5rem
+
 .btn-solid:hover,
 .btn-outline:hover
   background: var(--green-dark)
@@ -128,7 +132,7 @@ input:focus-visible
   display: flex
   flex-wrap: wrap
   gap: .75rem
-  margin-block: 1.25rem
+  margin-block: .6rem
 
 .skip-link
   position: absolute
@@ -216,16 +220,18 @@ input:focus-visible
 
   a
     display: block
-    padding: .8rem .75rem
+    padding: .9rem .75rem
     font-weight: 500
     text-decoration: none
-    border-bottom: 4px solid transparent
 
     &:hover
       text-decoration: underline
 
+    // The page you are on: solid gold with dark text.
     &[aria-current]
-      border-color: var(--gold)
+      background: var(--gold)
+      color: var(--green-dark)
+      font-weight: 700
 
 .menu-button
   display: none
@@ -260,38 +266,54 @@ input:focus-visible
     padding: .85rem .75rem
     font-size: 1.1rem
 
-    &[aria-current]
-      border-color: transparent
-      text-decoration: underline
-      text-decoration-color: var(--gold)
-      text-decoration-thickness: 3px
-
 // ---------------------------------------------------------------- page furniture
 
 main
   padding-block: 2rem 3rem
+  line-height: 1.5
 
+  // Spacing for every page: clear room above a title, then its section held close together.
   section
-    margin-top: 2.75rem
+    margin-top: 1.75rem
 
-.lead
+  h2
+    margin-bottom: .3rem
+
+  h3
+    margin-bottom: .25rem
+
+    &:not(:first-child)
+      margin-top: 1rem
+
+  p,
+  ul,
+  ol,
+  address
+    margin-bottom: .6rem
+
+main .lead
+  margin-bottom: 1rem
   font-size: 1.15rem
 
+// Bootstrap makes .prose a flex column whose gap is added on top of every margin, so go
+// back to plain blocks, where only our own margins count.
 .prose
+  display: block
   max-width: 44rem
+  line-height: inherit
 
   img
     display: block
     max-width: 100%
     height: auto
-    margin-block: 1.5rem
+    margin-block: 1rem
     border-radius: .375rem
 
-  h2
-    margin-top: 2.25rem
+  h2:not(:first-child)
+    margin-top: 1.75rem
 
   li
-    margin-bottom: .4rem
+    margin-bottom: .15rem
 
 .back-link
   display: inline-block
@@ -319,6 +341,10 @@ main
 .panel-tint
   background: var(--tint)
 
+  // White, so the box still shows on the tinted card.
+  address
+    background: #fff
+
 // The two ways to pay, side by side: a green title bar on each.
 .pay-card
   overflow: hidden
@@ -330,16 +356,23 @@ main
     background: var(--green)
     color: #fff
 
-  address
-    padding: .85rem 1rem
-    border-left: .4rem solid var(--gold)
-    background: var(--tint)
-    font-weight: 600
+// Street and mailing addresses.
+main address
+  padding: .85rem 1rem
+  border-left: .4rem solid var(--gold)
+  background: var(--tint)
+  font-weight: 600
 
 .phone
   font-size: 1.3rem
   font-weight: 700
   white-space: nowrap
+
+// An email address is too long to hold on one line on a small phone. Templates put a <wbr>
+// before the @ so it breaks there first.
+.phone-email
+  white-space: normal
+  overflow-wrap: anywhere
 
 .split
   display: grid
@@ -400,7 +433,7 @@ figcaption
   display: grid
   grid-template-columns: 6rem minmax(0, 1fr)
   gap: .75rem 1.5rem
-  padding-block: 1.5rem
+  padding-block: 1rem
   border-top: 2px solid var(--line)
 
   h3
@@ -462,6 +495,7 @@ figcaption
   --season: #b04a1e
 
 .latest-issue
+  margin-top: 1rem
   padding: 1.5rem
   border: 2px solid var(--line)
   border-left: .75rem solid var(--season, var(--green))
@@ -537,7 +571,7 @@ figcaption
   display: grid
   gap: 1rem 2rem
   align-items: start
-  padding-block: 1.75rem
+  padding-block: 1.25rem
   border-top: 2px solid var(--line)
 
   // Side by side, with the text right next to the photo however narrow the photo is.
@@ -713,13 +747,13 @@ html:has(.viewer[open])
 // Every table: green heading row, striped rows, room around the text.
 table
   width: 100%
-  margin-block: 1rem 1.5rem
+  margin-block: .3rem .5rem
   border: 2px solid var(--green)
   border-collapse: collapse
 
 th,
 td
-  padding: .7rem 1rem
+  padding: .4rem .75rem
   text-align: left
   vertical-align: top
 

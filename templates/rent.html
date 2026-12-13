@@ -5,27 +5,39 @@
 <p class="lead">Two historic settings in Alpharetta: the Mansell House and Gardens, and the Log Cabin.</p>
 <div class="panel panel-tint">
   <h2>To check a date or arrange a tour</h2>
-  <p>Call {{ r.name }} at <a class="phone" href="tel:+1{{ r.phone }}">{{ r.phone }}</a><br>or email <a href="mailto:{{ r.email }}?subject=Rental%20inquiry">{{ r.email }}</a>.</p>
+  <p>Call {{ r.name }} at <a class="phone" href="tel:+1{{ r.phone }}">{{ r.phone }}</a><br>or email <a class="phone phone-email" href="mailto:{{ r.email }}?subject=Rental%20inquiry">{{ r.email | replace(from="@", to="<wbr>@") | safe }}</a>.</p>
   <p>Please leave your name, phone number, event date, type of event and number of guests. We will get back to you within two business days.</p>
 </div>
 
 <section aria-labelledby="questions">
   <h2 id="questions">Common questions about the Mansell House</h2>
-  <div class="prose">
-    <h3>Can I bring my own caterer?</h3>
-    <p>Yes, you may bring your own licensed caterer. There is a caterer’s entrance and a kitchen with two refrigerators, a stove, a microwave and a sink.</p>
-    <h3>Can I serve alcohol?</h3>
-    <p>Yes. Please contact the City of Alpharetta for a liquor permit.</p>
-    <h3>Are tables and chairs included?</h3>
-    <p>Yes: 60 black padded folding chairs, five 8-foot tables and four 6-foot tables. You can rent anything else, such as a tent or white chairs, from an outside company.</p>
-    <h3>Can I put up a tent?</h3>
-    <p>Yes, on the patio. The gazebo and arbor have electrical outlets.</p>
-    <h3>Do I need to clean up?</h3>
-    <p>Yes. Please leave the house and gardens the way you found them.</p>
-    <h3>Who can help with hotel rooms?</h3>
-    <p>The Alpharetta Convention and Visitors Bureau will help at no charge. Call <a href="tel:+16782972811">678-297-2811</a>.</p>
-    <p><a href="/mansell_house_info_packet.pdf">Printable information sheet with floor plan</a> (PDF). Use the phone number on this page, not the one in the sheet.</p>
+  <div class="split">
+    <div class="panel">
+      <h3>Can I bring my own caterer?</h3>
+      <p>Yes, you may bring your own licensed caterer. There is a caterer’s entrance and a kitchen with two refrigerators, a stove, a microwave and a sink.</p>
+    </div>
+    <div class="panel">
+      <h3>Can I serve alcohol?</h3>
+      <p>Yes. Please contact the City of Alpharetta for a liquor permit.</p>
+    </div>
+    <div class="panel">
+      <h3>Are tables and chairs included?</h3>
+      <p>Yes: 60 black padded folding chairs, five 8-foot tables and four 6-foot tables. You can rent anything else, such as a tent or white chairs, from an outside company.</p>
+    </div>
+    <div class="panel">
+      <h3>Can I put up a tent?</h3>
+      <p>Yes, on the patio. The gazebo and arbor have electrical outlets.</p>
+    </div>
+    <div class="panel">
+      <h3>Do I need to clean up?</h3>
+      <p>Yes. Please leave the house and gardens the way you found them.</p>
+    </div>
+    <div class="panel">
+      <h3>Who can help with hotel rooms?</h3>
+      <p>The Alpharetta Convention and Visitors Bureau will help at no charge. Call <a href="tel:+16782972811">678-297-2811</a>.</p>
+    </div>
   </div>
+  <p class="mt-4"><a href="/mansell_house_info_packet.pdf">Printable information sheet with floor plan</a> (PDF). Use the phone number on this page, not the one in the sheet.</p>
 </section>
 
 <section aria-labelledby="mansell">

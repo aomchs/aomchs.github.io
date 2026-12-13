@@ -13,7 +13,7 @@ Members keep our archives, historic buildings and free programs going. We would 
 | Membership | Cost per year |
 |---|---|
 | Individual | $20 |
-| Family (everyone in one household) | $30 |
+| Family (everyone in one household) | $50 |
 | Members age 80 and over | Free |
 
 Dues are paid each July and cover July 1 to June 30.
@@ -24,10 +24,7 @@ Dues are paid each July and cover July 1 to June 30.
 2. Make your check out to **AOMCHS**.
 3. Mail both to:
 
-AOMCHS Treasurer<br>
-Mansell House<br>
-1835 Old Milton Parkway<br>
-Alpharetta, GA 30009
+<address>AOMCHS Treasurer<br>Mansell House<br>1835 Old Milton Parkway<br>Alpharetta, GA 30009</address>
 
 You can also pay by cash or check at any monthly program.
 

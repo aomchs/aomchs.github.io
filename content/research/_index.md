@@ -292,15 +292,15 @@ Watch people who spent most of their lives here tell their own stories: [Alphare
 
 ## Other helpful websites {#websites}
 
-- [Georgia Archives](https://www.georgiaarchives.org)
-- [National Archives at Atlanta](https://www.archives.gov/atlanta)
+- [Ancestry.com](https://www.ancestry.com/)
+- [Appalachian Genealogy and History](https://appalachiangenealogy.com/)
 - [Atlanta History Center](https://www.atlantahistorycenter.com/)
+- [Cyndi’s List of genealogy websites](https://www.cyndislist.com/)
 - [DeKalb History Center](https://dekalbhistory.org/)
+- [Genealogy.com](https://www.genealogy.com/)
+- [Georgia Archives](https://www.georgiaarchives.org)
+- [Georgia Trust for Historic Preservation](https://www.georgiatrust.org/)
 - [Gwinnett Historical Society](https://www.gwinnetths.org/)
 - [Historical Society of Forsyth County](https://historicforsyth.com/)
-- [Georgia Trust for Historic Preservation](https://www.georgiatrust.org/)
-- [Appalachian Genealogy and History](https://appalachiangenealogy.com/)
-- [Cyndi’s List of genealogy websites](https://www.cyndislist.com/)
+- [National Archives at Atlanta](https://www.archives.gov/atlanta)
 - [USGenWeb Project](https://www.usgenweb.org/)
-- [Ancestry.com](https://www.ancestry.com/)
-- [Genealogy.com](https://www.genealogy.com/)
